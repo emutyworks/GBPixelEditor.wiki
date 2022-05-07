@@ -1,5 +1,4 @@
-Editor to create Sprite/Tile data for Game Boy.  
-I started developing tools for Game Boy. :D
+Editor to create Sprite/Tile data for Game Boy.
 
 ## Goal
 - I plan to have something that works offline in the browser.  
