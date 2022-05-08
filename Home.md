@@ -17,7 +17,7 @@ https://gbdev.io/pandocs/Palettes.html
 ## Demo
 https://emutyworks.github.io/GBPixelEditor/  
 
-[![GBPixelEditor](https://img.youtube.com/vi/qY6ZNJzZjOk/0.jpg)](https://www.youtube.com/watch?v=qY6ZNJzZjOk)
+<img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBPixelEditor/wiki/20220509.png">
 
 ## References
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBPixelEditor/wiki/tile_data_structure.png">
