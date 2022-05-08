@@ -2,6 +2,7 @@ Editor to create Sprite/Tile data for Game Boy.
 
 ## Change log
 ```
+- Supports copying to the clipboard of the editor.
 - Supported download in C/C++ language.
 ```
 
