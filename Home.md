@@ -2,6 +2,7 @@ Editor to create Sprite/Tile data for Game Boy.
 
 ## Change log
 ```
+- Supports fill.
 - Supports editing in 8x16 and 16x16.
 - Supports copying between clipboards.
 - Supports clipboard history.
