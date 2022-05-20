@@ -10,6 +10,8 @@ Learning Game Boy programming step by step. Let's start game programming with As
 
 ## Change log
 ```
+- Supports inversion. (horizontal and vertical)
+- Supports rotation. (clockwise and counter clockwise)
 - Supports fill.
 - Supports editing in 8x16 and 16x16.
 - Supports copying between clipboards.
