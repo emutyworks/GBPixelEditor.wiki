@@ -32,7 +32,7 @@ https://gbdev.io/pandocs/Palettes.html
 ## Demo
 https://emutyworks.github.io/GBPixelEditor/  
 
-[![GBPixelEditor](https://img.youtube.com/vi/bYb5jLmhMX8/0.jpg)](https://www.youtube.com/watch?v=bYb5jLmhMX8)]
+[![GBPixelEditor](https://img.youtube.com/vi/bYb5jLmhMX8/0.jpg)](https://www.youtube.com/watch?v=bYb5jLmhMX8)
 
 ## References
 <img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/GBPixelEditor/wiki/tile_data_structure.png">
