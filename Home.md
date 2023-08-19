@@ -21,14 +21,6 @@ This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
 - Supported download in C/C++ language.
 ```
 
-## Goal
-- I plan to have something that works offline in the browser.  
-- Supports Attributes/Flags settings.  
-https://gbdev.io/pandocs/Tile_Maps.html  
-https://gbdev.io/pandocs/OAM.html
-- support GBC color palette.  
-https://gbdev.io/pandocs/Palettes.html
-
 ## Demo
 https://emutyworks.github.io/GBPixelEditor/  
 
