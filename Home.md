@@ -4,7 +4,7 @@ Editor to create Sprite/Tile data for Game Boy.
 * [GBCMapEditor](https://github.com/emutyworks/GBCMapEditor/wiki)  
 Editor to Tile Maps for Game Boy Color.
 * [Learning GB Programming: Car Game](https://github.com/emutyworks/Learning-GB-Programming/wiki/Car-Game)  
-This is a game for Game Boy Color that I am currently developing in Assembly language. 
+This is a Game Boy game currently developing in Assembly language.
 * [GBAddClockCyclesTool](https://github.com/emutyworks/GBAddClockCyclesTool/wiki)  
 This tool to add clock cycles of CPU (LR35902) to Game Boy assembly code.
 
